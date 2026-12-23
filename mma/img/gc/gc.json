@@ -1,0 +1,802 @@
+[
+ [
+  "first_win",
+  10,
+  {
+   "tr": [
+    "İlk zafer",
+    "İlk dövüşünü kazan"
+   ],
+   "en-US": [
+    "First victory",
+    "Win your first fight"
+   ],
+   "de-DE": [
+    "Erster Sieg",
+    "Gewinne deinen ersten Kampf"
+   ],
+   "fr-FR": [
+    "Première victoire",
+    "Gagne ton premier combat"
+   ],
+   "es-ES": [
+    "Primera victoria",
+    "Gana tu primer combate"
+   ],
+   "pt-BR": [
+    "Primeira vitória",
+    "Vença sua primeira luta"
+   ],
+   "ru": [
+    "Первая победа",
+    "Выиграй первый бой"
+   ],
+   "zh-Hans": [
+    "首胜",
+    "赢得第一场比赛"
+   ],
+   "ja": [
+    "初勝利",
+    "最初の試合に勝つ"
+   ],
+   "ko": [
+    "첫 승리",
+    "첫 경기에서 승리"
+   ],
+   "es-MX": [
+    "Primera victoria",
+    "Gana tu primer combate"
+   ]
+  }
+ ],
+ [
+  "win_10",
+  30,
+  {
+   "tr": [
+    "Isındın",
+    "10 dövüş kazan"
+   ],
+   "en-US": [
+    "Warmed up",
+    "Win 10 fights"
+   ],
+   "de-DE": [
+    "Warmgelaufen",
+    "Gewinne 10 Kämpfe"
+   ],
+   "fr-FR": [
+    "Échauffé",
+    "Gagne 10 combats"
+   ],
+   "es-ES": [
+    "En calor",
+    "Gana 10 combates"
+   ],
+   "pt-BR": [
+    "Aquecido",
+    "Vença 10 lutas"
+   ],
+   "ru": [
+    "Разогрелся",
+    "Выиграй 10 боёв"
+   ],
+   "zh-Hans": [
+    "热身完毕",
+    "赢得10场比赛"
+   ],
+   "ja": [
+    "ウォームアップ完了",
+    "10勝する"
+   ],
+   "ko": [
+    "몸풀기 완료",
+    "10승 달성"
+   ],
+   "es-MX": [
+    "En calor",
+    "Gana 10 combates"
+   ]
+  }
+ ],
+ [
+  "win_50",
+  60,
+  {
+   "tr": [
+    "Kafesin sahibi",
+    "50 dövüş kazan"
+   ],
+   "en-US": [
+    "Owner of the cage",
+    "Win 50 fights"
+   ],
+   "de-DE": [
+    "Herr des Käfigs",
+    "Gewinne 50 Kämpfe"
+   ],
+   "fr-FR": [
+    "Maître de la cage",
+    "Gagne 50 combats"
+   ],
+   "es-ES": [
+    "Dueño de la jaula",
+    "Gana 50 combates"
+   ],
+   "pt-BR": [
+    "Dono da jaula",
+    "Vença 50 lutas"
+   ],
+   "ru": [
+    "Хозяин клетки",
+    "Выиграй 50 боёв"
+   ],
+   "zh-Hans": [
+    "八角笼之主",
+    "赢得50场比赛"
+   ],
+   "ja": [
+    "ケージの主",
+    "50勝する"
+   ],
+   "ko": [
+    "케이지의 주인",
+    "50승 달성"
+   ],
+   "es-MX": [
+    "Dueño de la jaula",
+    "Gana 50 combates"
+   ]
+  }
+ ],
+ [
+  "fight_100",
+  50,
+  {
+   "tr": [
+    "Eski toprak",
+    "100 dövüşe çık"
+   ],
+   "en-US": [
+    "Old hand",
+    "Fight 100 times"
+   ],
+   "de-DE": [
+    "Alter Hase",
+    "Bestreite 100 Kämpfe"
+   ],
+   "fr-FR": [
+    "Vieux briscard",
+    "Dispute 100 combats"
+   ],
+   "es-ES": [
+    "Veterano",
+    "Disputa 100 combates"
+   ],
+   "pt-BR": [
+    "Veterano",
+    "Dispute 100 lutas"
+   ],
+   "ru": [
+    "Ветеран",
+    "Проведи 100 боёв"
+   ],
+   "zh-Hans": [
+    "沙场老将",
+    "参加100场比赛"
+   ],
+   "ja": [
+    "ベテラン",
+    "100試合戦う"
+   ],
+   "ko": [
+    "베테랑",
+    "100경기 출전"
+   ],
+   "es-MX": [
+    "Veterano",
+    "Disputa 100 combates"
+   ]
+  }
+ ],
+ [
+  "tko",
+  20,
+  {
+   "tr": [
+    "Erken paydos",
+    "Bir dövüşü TKO ile bitir"
+   ],
+   "en-US": [
+    "Early night",
+    "End a fight by TKO"
+   ],
+   "de-DE": [
+    "Früher Feierabend",
+    "Beende einen Kampf durch TKO"
+   ],
+   "fr-FR": [
+    "Soirée écourtée",
+    "Termine un combat par TKO"
+   ],
+   "es-ES": [
+    "Noche corta",
+    "Termina un combate por TKO"
+   ],
+   "pt-BR": [
+    "Noite curta",
+    "Termine uma luta por TKO"
+   ],
+   "ru": [
+    "Короткий вечер",
+    "Закончи бой техническим нокаутом"
+   ],
+   "zh-Hans": [
+    "提前收工",
+    "以TKO结束一场比赛"
+   ],
+   "ja": [
+    "早仕舞い",
+    "TKOで試合を終わらせる"
+   ],
+   "ko": [
+    "조기 퇴근",
+    "TKO로 경기 끝내기"
+   ],
+   "es-MX": [
+    "Noche corta",
+    "Termina un combate por TKO"
+   ]
+  }
+ ],
+ [
+  "clean",
+  20,
+  {
+   "tr": [
+    "Dokunulmaz",
+    "Hiç isabet almadan kazan"
+   ],
+   "en-US": [
+    "Untouchable",
+    "Win without taking a hit"
+   ],
+   "de-DE": [
+    "Unantastbar",
+    "Gewinne ohne Gegentreffer"
+   ],
+   "fr-FR": [
+    "Intouchable",
+    "Gagne sans être touché"
+   ],
+   "es-ES": [
+    "Intocable",
+    "Gana sin recibir impactos"
+   ],
+   "pt-BR": [
+    "Intocável",
+    "Vença sem sofrer acertos"
+   ],
+   "ru": [
+    "Неприкасаемый",
+    "Победи, не пропустив ни удара"
+   ],
+   "zh-Hans": [
+    "无人能碰",
+    "不被击中赢得比赛"
+   ],
+   "ja": [
+    "アンタッチャブル",
+    "被弾なしで勝つ"
+   ],
+   "ko": [
+    "언터처블",
+    "한 번도 맞지 않고 승리"
+   ],
+   "es-MX": [
+    "Intocable",
+    "Gana sin recibir impactos"
+   ]
+  }
+ ],
+ [
+  "allin",
+  40,
+  {
+   "tr": [
+    "Ya hep ya hiç",
+    "ALL-IN kullandığın dövüşü kazan"
+   ],
+   "en-US": [
+    "All or nothing",
+    "Win a fight where you used ALL-IN"
+   ],
+   "de-DE": [
+    "Alles oder nichts",
+    "Gewinne einen Kampf mit ALL-IN"
+   ],
+   "fr-FR": [
+    "Tout ou rien",
+    "Gagne un combat où tu as fait ALL-IN"
+   ],
+   "es-ES": [
+    "Todo o nada",
+    "Gana un combate usando ALL-IN"
+   ],
+   "pt-BR": [
+    "Tudo ou nada",
+    "Vença uma luta usando ALL-IN"
+   ],
+   "ru": [
+    "Всё или ничего",
+    "Выиграй бой, сыграв ALL-IN"
+   ],
+   "zh-Hans": [
+    "孤注一掷",
+    "使用ALL-IN并获胜"
+   ],
+   "ja": [
+    "一か八か",
+    "ALL-INを使った試合に勝つ"
+   ],
+   "ko": [
+    "모 아니면 도",
+    "ALL-IN을 쓴 경기에서 승리"
+   ],
+   "es-MX": [
+    "Todo o nada",
+    "Gana un combate usando ALL-IN"
+   ]
+  }
+ ],
+ [
+  "golden",
+  80,
+  {
+   "tr": [
+    "Altın yumruk",
+    "Altın Nakavt yap"
+   ],
+   "en-US": [
+    "Golden fist",
+    "Land a Golden Knockout"
+   ],
+   "de-DE": [
+    "Goldene Faust",
+    "Schaffe einen Goldenen K.o."
+   ],
+   "fr-FR": [
+    "Poing d’or",
+    "Réussis un K.-O. doré"
+   ],
+   "es-ES": [
+    "Puño de oro",
+    "Logra un Nocaut dorado"
+   ],
+   "pt-BR": [
+    "Punho de ouro",
+    "Acerte um Nocaute dourado"
+   ],
+   "ru": [
+    "Золотой кулак",
+    "Нанеси Золотой нокаут"
+   ],
+   "zh-Hans": [
+    "黄金之拳",
+    "打出黄金KO"
+   ],
+   "ja": [
+    "黄金の拳",
+    "ゴールデンKOを決める"
+   ],
+   "ko": [
+    "황금 주먹",
+    "골든 KO 성공"
+   ],
+   "es-MX": [
+    "Puño de oro",
+    "Logra un Nocaut dorado"
+   ]
+  }
+ ],
+ [
+  "long_shot",
+  40,
+  {
+   "tr": [
+    "İmkânsız vuruş",
+    "Şansın %20 ya da altındayken isabet bul"
+   ],
+   "en-US": [
+    "Impossible strike",
+    "Land a hit at 20% chance or less"
+   ],
+   "de-DE": [
+    "Unmöglicher Treffer",
+    "Triff bei höchstens 20 % Chance"
+   ],
+   "fr-FR": [
+    "Coup impossible",
+    "Touche avec 20 % de chances ou moins"
+   ],
+   "es-ES": [
+    "Golpe imposible",
+    "Acierta con un 20 % o menos"
+   ],
+   "pt-BR": [
+    "Golpe impossível",
+    "Acerte com 20% de chance ou menos"
+   ],
+   "ru": [
+    "Невозможный удар",
+    "Попади при шансе 20% или ниже"
+   ],
+   "zh-Hans": [
+    "不可能的一击",
+    "在20%或更低的几率下命中"
+   ],
+   "ja": [
+    "奇跡の一撃",
+    "命中率20%以下で当てる"
+   ],
+   "ko": [
+    "불가능한 한 방",
+    "확률 20% 이하에서 적중"
+   ],
+   "es-MX": [
+    "Golpe imposible",
+    "Acierta con un 20 % o menos"
+   ]
+  }
+ ],
+ [
+  "all_hands",
+  80,
+  {
+   "tr": [
+    "Tam cephane",
+    "Bir kariyerde bütün kombinasyonları oyna"
+   ],
+   "en-US": [
+    "Full arsenal",
+    "Play every combination in one career"
+   ],
+   "de-DE": [
+    "Volles Arsenal",
+    "Spiele alle Kombinationen in einer Karriere"
+   ],
+   "fr-FR": [
+    "Arsenal complet",
+    "Joue toutes les combinaisons en une carrière"
+   ],
+   "es-ES": [
+    "Arsenal completo",
+    "Juega todas las combinaciones en una carrera"
+   ],
+   "pt-BR": [
+    "Arsenal completo",
+    "Jogue todas as combinações em uma carreira"
+   ],
+   "ru": [
+    "Полный арсенал",
+    "Сыграй все комбинации за одну карьеру"
+   ],
+   "zh-Hans": [
+    "全套武器",
+    "在一个生涯中打出所有组合"
+   ],
+   "ja": [
+    "全弾装填",
+    "1つのキャリアで全コンボを使う"
+   ],
+   "ko": [
+    "완전 무장",
+    "한 커리어에서 모든 콤보 사용"
+   ],
+   "es-MX": [
+    "Arsenal completo",
+    "Juega todas las combinaciones en una carrera"
+   ]
+  }
+ ],
+ [
+  "star_5",
+  50,
+  {
+   "tr": [
+    "Beş yıldız",
+    "Bir kartını 5 yıldıza çıkar"
+   ],
+   "en-US": [
+    "Five stars",
+    "Raise a card to 5 stars"
+   ],
+   "de-DE": [
+    "Fünf Sterne",
+    "Bringe eine Karte auf 5 Sterne"
+   ],
+   "fr-FR": [
+    "Cinq étoiles",
+    "Monte une carte à 5 étoiles"
+   ],
+   "es-ES": [
+    "Cinco estrellas",
+    "Sube una carta a 5 estrellas"
+   ],
+   "pt-BR": [
+    "Cinco estrelas",
+    "Leve uma carta a 5 estrelas"
+   ],
+   "ru": [
+    "Пять звёзд",
+    "Подними карту до 5 звёзд"
+   ],
+   "zh-Hans": [
+    "五星",
+    "将一张卡牌升到5星"
+   ],
+   "ja": [
+    "五つ星",
+    "カードを星5にする"
+   ],
+   "ko": [
+    "별 다섯 개",
+    "카드 한 장을 5성으로 강화"
+   ],
+   "es-MX": [
+    "Cinco estrellas",
+    "Sube una carta a 5 estrellas"
+   ]
+  }
+ ],
+ [
+  "rank_15",
+  30,
+  {
+   "tr": [
+    "Listedesin",
+    "İlk 15'e gir"
+   ],
+   "en-US": [
+    "On the list",
+    "Enter the top 15"
+   ],
+   "de-DE": [
+    "Auf der Liste",
+    "Komm in die Top 15"
+   ],
+   "fr-FR": [
+    "Sur la liste",
+    "Entre dans le top 15"
+   ],
+   "es-ES": [
+    "En la lista",
+    "Entra en el top 15"
+   ],
+   "pt-BR": [
+    "Na lista",
+    "Entre no top 15"
+   ],
+   "ru": [
+    "Ты в списке",
+    "Войди в топ-15"
+   ],
+   "zh-Hans": [
+    "榜上有名",
+    "进入前15名"
+   ],
+   "ja": [
+    "ランク入り",
+    "トップ15に入る"
+   ],
+   "ko": [
+    "랭킹 진입",
+    "톱 15 진입"
+   ],
+   "es-MX": [
+    "En la lista",
+    "Entra en el top 15"
+   ]
+  }
+ ],
+ [
+  "rank_5",
+  60,
+  {
+   "tr": [
+    "Kapıdaki aday",
+    "İlk 5'e gir"
+   ],
+   "en-US": [
+    "Knocking on the door",
+    "Enter the top 5"
+   ],
+   "de-DE": [
+    "Anwärter auf den Gürtel",
+    "Komm in die Top 5"
+   ],
+   "fr-FR": [
+    "Prétendant sérieux",
+    "Entre dans le top 5"
+   ],
+   "es-ES": [
+    "A las puertas del título",
+    "Entra en el top 5"
+   ],
+   "pt-BR": [
+    "Às portas do título",
+    "Entre no top 5"
+   ],
+   "ru": [
+    "Претендент на пояс",
+    "Войди в топ-5"
+   ],
+   "zh-Hans": [
+    "有力挑战者",
+    "进入前5名"
+   ],
+   "ja": [
+    "王座は目前",
+    "トップ5に入る"
+   ],
+   "ko": [
+    "유력 도전자",
+    "톱 5 진입"
+   ],
+   "es-MX": [
+    "A las puertas del título",
+    "Entra en el top 5"
+   ]
+  }
+ ],
+ [
+  "belt",
+  100,
+  {
+   "tr": [
+    "Yeni şampiyon",
+    "Kemeri kazan"
+   ],
+   "en-US": [
+    "New champion",
+    "Win the belt"
+   ],
+   "de-DE": [
+    "Neuer Champion",
+    "Gewinne den Gürtel"
+   ],
+   "fr-FR": [
+    "Nouveau champion",
+    "Gagne la ceinture"
+   ],
+   "es-ES": [
+    "Nuevo campeón",
+    "Gana el cinturón"
+   ],
+   "pt-BR": [
+    "Novo campeão",
+    "Conquiste o cinturão"
+   ],
+   "ru": [
+    "Новый чемпион",
+    "Завоюй пояс"
+   ],
+   "zh-Hans": [
+    "新科冠军",
+    "赢得腰带"
+   ],
+   "ja": [
+    "新王者",
+    "ベルトを獲得する"
+   ],
+   "ko": [
+    "새 챔피언",
+    "벨트 획득"
+   ],
+   "es-MX": [
+    "Nuevo campeón",
+    "Gana el cinturón"
+   ]
+  }
+ ],
+ [
+  "defend_3",
+  100,
+  {
+   "tr": [
+    "Hanedan",
+    "Kemerini 3 kez koru"
+   ],
+   "en-US": [
+    "Dynasty",
+    "Defend your belt 3 times"
+   ],
+   "de-DE": [
+    "Dynastie",
+    "Verteidige deinen Gürtel 3-mal"
+   ],
+   "fr-FR": [
+    "Dynastie",
+    "Défends ta ceinture 3 fois"
+   ],
+   "es-ES": [
+    "Dinastía",
+    "Defiende tu cinturón 3 veces"
+   ],
+   "pt-BR": [
+    "Dinastia",
+    "Defenda seu cinturão 3 vezes"
+   ],
+   "ru": [
+    "Династия",
+    "Защити пояс 3 раза"
+   ],
+   "zh-Hans": [
+    "王朝",
+    "卫冕3次"
+   ],
+   "ja": [
+    "王朝",
+    "ベルトを3回防衛する"
+   ],
+   "ko": [
+    "왕조",
+    "벨트 3회 방어"
+   ],
+   "es-MX": [
+    "Dinastía",
+    "Defiende tu cinturón 3 veces"
+   ]
+  }
+ ],
+ [
+  "season_5",
+  50,
+  {
+   "tr": [
+    "Uzun yol",
+    "Bir kariyerde 5. sezona ulaş"
+   ],
+   "en-US": [
+    "The long road",
+    "Reach season 5 in one career"
+   ],
+   "de-DE": [
+    "Der lange Weg",
+    "Erreiche Saison 5 in einer Karriere"
+   ],
+   "fr-FR": [
+    "La longue route",
+    "Atteins la saison 5 en une carrière"
+   ],
+   "es-ES": [
+    "El largo camino",
+    "Llega a la temporada 5 en una carrera"
+   ],
+   "pt-BR": [
+    "O longo caminho",
+    "Chegue à temporada 5 em uma carreira"
+   ],
+   "ru": [
+    "Долгий путь",
+    "Дойди до 5-го сезона за одну карьеру"
+   ],
+   "zh-Hans": [
+    "漫漫长路",
+    "在一个生涯中到达第5赛季"
+   ],
+   "ja": [
+    "長い道のり",
+    "1つのキャリアでシーズン5に到達"
+   ],
+   "ko": [
+    "머나먼 길",
+    "한 커리어에서 시즌 5 도달"
+   ],
+   "es-MX": [
+    "El largo camino",
+    "Llega a la temporada 5 en una carrera"
+   ]
+  }
+ ]
+]
